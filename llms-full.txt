@@ -11,16 +11,16 @@ Product builder teaching non-technical people how to build in this economy
 
 - Full name: Fachry Nuzuli Kamal
 - Location: Riau, Indonesia
-- Current role: Sr Product Manager (Digital Transformation Lead), APRIL Group, Transport Division
+- Current role: Sr Product Manager (Digital Transformation Lead), Enterprise Transport & Fleet (Industrial Logistics Group, SEA)
 - Education: Bachelor of Economics, USU (Universitas Sumatera Utara, graduated 2020)
 - Languages: Bahasa Indonesia (native), English (fluent)
 - Compass: Make employment optional.
 
 ## What He Does (Now)
 
-### 1. Enterprise Product Leadership (APRIL Group, Transport Division, May 2022 onward)
+### 1. Enterprise Product Leadership (Industrial Logistics Group, SEA, May 2022 onward)
 - Owns product direction and approves all change requests for the Fleet Management System (FMS) product suite, integrating Driver Management, Fuel Management, and Workshop Management alongside core dispatch and fleet operations.
-- Leads digital transformation initiatives across fleet, tyre, and woodhandling operations.
+- Leads digital transformation initiatives across fleet, tyre, and bulk material handling operations.
 - Drives organization-wide AI enablement, growing adoption from an initial team of 5 people to up to 900 people across operational shifts.
 
 ### 2. Teaching Non-Technical People How to Build in This Economy
@@ -58,12 +58,12 @@ Three core parts:
 - Helped improve 30-day subscriber retention from 15% to 25%.
 - Launched two educational cohorts and published an archive of ~17 Indonesian equity research essays grounded in margin of safety, business quality, and capital allocation.
 
-### Sep 2021 to May 2022 | Operations Analyst, Transport Division | APRIL Group
+### Sep 2021 to May 2022 | Operations Analyst, Transport Division | Industrial Logistics Group (SEA)
 - Built SQL and SAP analytical workflows covering 150+ daily operational transactions.
 - Identified operational bottlenecks contributing to a 15% reduction in downtime.
 
-### May 2022 onward | Sr Product Manager (Digital Transformation Lead), Transport Division | APRIL Group
-- Progressed from delivering individual digital projects to owning full product direction for the Fleet Management System suite and leading cross-site transformation across fleet, tyre, and woodhandling operations.
+### May 2022 onward | Sr Product Manager (Digital Transformation Lead), Transport Division | Industrial Logistics Group (SEA)
+- Progressed from delivering individual digital projects to owning full product direction for the Fleet Management System suite and leading cross-site transformation across fleet, tyre, and bulk material handling operations.
 
 ## Verified Proof & Impact Numbers
 
@@ -85,8 +85,8 @@ These nine systems represent the operational problem spaces Fachry has owned and
 4. **Driver Behavior & Fatigue Control**: Real-time behavioral telemetry and fatigue intervention workflows designed to improve field safety outcomes.
 5. **Workshop Management System**: Preventive and corrective repair scheduling, service-bay queue coordination, and turnaround visibility for heavy fleet assets.
 6. **Fuel Management System**: Automated fuel dispensing integrated with RFID identification to close reconciliation gaps and prevent leakage.
-7. **Futong Loading System**: Port-side cargo loading coordination, queue synchronization, and throughput visibility.
-8. **Digital Woodyard System**: Digitized yard receiving, cargo unloading orchestration, and inventory movement tracking.
+7. **Automated Loading System**: Port-side cargo loading coordination, queue synchronization, and throughput visibility.
+8. **Digital Yard Management System**: Digitized yard receiving, cargo unloading orchestration, and inventory movement tracking.
 9. **E-Learning, Face ID Attendance & Control Tower**: Replacing live classroom instruction with scalable digital e-learning, deploying biometric Face ID shift attendance, and unifying field telemetry into an operational Control Tower dashboard.
 
 ## Principles: What He Stands For

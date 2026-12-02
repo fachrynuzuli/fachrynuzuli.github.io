@@ -18,5 +18,5 @@ The site serves two simultaneous readers:
 
 ## Confidentiality Boundaries
 
-- Enterprise systems from APRIL Group are presented as rebuilt product theses and headline outcomes without confidential internal architectures, credentials, or proprietary artifacts.
+- Enterprise systems from large-scale industrial logistics are presented as rebuilt product theses and headline outcomes without confidential internal architectures, credentials, or proprietary artifacts.
 - Keep public scope strictly to personal profile, public proof, teaching frameworks, open resources, and public writings (`in.thisecono.my`, Bearblog, Substack).
